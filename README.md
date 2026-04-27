@@ -28,7 +28,7 @@ Since this app uses a Node.js/SQLite backend, we recommend deploying to **Render
 4. Once deployed, get your Render URL and update the `VITE_API_BASE_URL` in your GitHub Frontend deployment.
 
 ## Local Setup
-1. `git clone https://github.com/nani26-begin/resolution-tracker.git`
+1. `git clone https://github.com/venkatesh915/-resolution-tracker`
 2. `cd resolution-tracker`
 3. Backend: `cd backend && npm install && npx prisma db push && npm run dev`
 4. Frontend: `cd frontend && npm install && npm run dev`
